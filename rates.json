@@ -1,0 +1,774 @@
+{
+  "schema_version": 1,
+  "last_checked": "16 December 2026",
+  "notes": "Bundled reference prices. Not live quotes. Update this file only after checking the linked carrier source and retain the correct effective date.",
+  "carriers": {
+    "Royal Mail": {
+      "status": "verified_published",
+      "status_label": "Published tariff verified",
+      "effective_date": "5 October 2026",
+      "checked_date": "16 December 2026",
+      "price_basis": "Online prices and Post Office/stamped prices are stored separately. International rates use the same published guide.",
+      "source_urls": [
+        "https://www.royalmail.com/current-postage-prices",
+        "https://www.royalmail.com/sending/uk",
+        "https://www.royalmail.com/prices2026"
+      ]
+    },
+    "Evri": {
+      "status": "verified_published",
+      "status_label": "Public consumer prices verified",
+      "effective_date": "Current public prices displayed 16 December 2026",
+      "checked_date": "16 December 2026",
+      "price_basis": "Public consumer prices including VAT. ParcelShop/Locker and home drop-off options separated. Frequent Seller rates excluded.",
+      "source_urls": [
+        "https://www.evri.com/our-services/our-prices",
+        "https://www.evri.com/our-services/small-parcel",
+        "https://www.evri.com/our-services/parcelshop-delivery"
+      ]
+    },
+    "Parcelforce": {
+      "status": "quote_required",
+      "status_label": "Live quote required",
+      "effective_date": null,
+      "checked_date": "16 December 2026",
+      "price_basis": "No fixed comparable consumer price stored; do not infer a tariff.",
+      "source_urls": [
+        "https://www.parcelforce.com/prices2026"
+      ]
+    },
+    "DPD": {
+      "status": "quote_required",
+      "status_label": "Live quote required",
+      "effective_date": null,
+      "checked_date": "16 December 2026",
+      "price_basis": "No fixed comparable consumer price stored; price depends on booking details.",
+      "source_urls": [
+        "https://www.dpd.co.uk/"
+      ]
+    },
+    "Yodel": {
+      "status": "quote_required",
+      "status_label": "Live quote required",
+      "effective_date": null,
+      "checked_date": "16 December 2026",
+      "price_basis": "No fixed comparable consumer price stored; check current consumer availability.",
+      "source_urls": [
+        "https://www.yodel.co.uk/"
+      ]
+    }
+  },
+  "rates": {
+    "STAMPED_UK": [
+      [
+        "Letter",
+        100,
+        "1st Class",
+        180
+      ],
+      [
+        "Letter",
+        100,
+        "2nd Class",
+        91
+      ],
+      [
+        "Large letter",
+        100,
+        "1st Class",
+        330
+      ],
+      [
+        "Large letter",
+        100,
+        "2nd Class",
+        155
+      ],
+      [
+        "Large letter",
+        250,
+        "1st Class",
+        360
+      ],
+      [
+        "Large letter",
+        250,
+        "2nd Class",
+        190
+      ],
+      [
+        "Large letter",
+        500,
+        "1st Class",
+        360
+      ],
+      [
+        "Large letter",
+        500,
+        "2nd Class",
+        240
+      ],
+      [
+        "Large letter",
+        750,
+        "1st Class",
+        360
+      ],
+      [
+        "Large letter",
+        750,
+        "2nd Class",
+        270
+      ],
+      [
+        "Small parcel",
+        2000,
+        "1st Class",
+        590
+      ],
+      [
+        "Small parcel",
+        2000,
+        "2nd Class",
+        460
+      ],
+      [
+        "Medium parcel",
+        2000,
+        "1st Class",
+        870
+      ],
+      [
+        "Medium parcel",
+        2000,
+        "2nd Class",
+        750
+      ],
+      [
+        "Medium parcel",
+        10000,
+        "1st Class",
+        1090
+      ],
+      [
+        "Medium parcel",
+        10000,
+        "2nd Class",
+        950
+      ],
+      [
+        "Medium parcel",
+        20000,
+        "1st Class",
+        1690
+      ],
+      [
+        "Medium parcel",
+        20000,
+        "2nd Class",
+        1420
+      ]
+    ],
+    "ONLINE_UK": [
+      [
+        "Letter",
+        100,
+        "1st Class",
+        180
+      ],
+      [
+        "Letter",
+        100,
+        "2nd Class",
+        91
+      ],
+      [
+        "Large letter",
+        100,
+        "1st Class",
+        320
+      ],
+      [
+        "Large letter",
+        100,
+        "2nd Class",
+        155
+      ],
+      [
+        "Large letter",
+        250,
+        "1st Class",
+        330
+      ],
+      [
+        "Large letter",
+        250,
+        "2nd Class",
+        190
+      ],
+      [
+        "Large letter",
+        500,
+        "1st Class",
+        330
+      ],
+      [
+        "Large letter",
+        500,
+        "2nd Class",
+        240
+      ],
+      [
+        "Large letter",
+        750,
+        "1st Class",
+        330
+      ],
+      [
+        "Large letter",
+        750,
+        "2nd Class",
+        270
+      ],
+      [
+        "Small parcel",
+        2000,
+        "1st Class",
+        570
+      ],
+      [
+        "Small parcel",
+        2000,
+        "2nd Class",
+        440
+      ],
+      [
+        "Medium parcel",
+        2000,
+        "1st Class",
+        820
+      ],
+      [
+        "Medium parcel",
+        2000,
+        "2nd Class",
+        700
+      ],
+      [
+        "Medium parcel",
+        10000,
+        "1st Class",
+        1040
+      ],
+      [
+        "Medium parcel",
+        10000,
+        "2nd Class",
+        900
+      ],
+      [
+        "Medium parcel",
+        20000,
+        "1st Class",
+        1640
+      ],
+      [
+        "Medium parcel",
+        20000,
+        "2nd Class",
+        1370
+      ]
+    ],
+    "INTL_STANDARD_LETTER": 360,
+    "INTL_STANDARD_LARGE": [
+      [
+        100,
+        "Europe",
+        380
+      ],
+      [
+        100,
+        "World Zone 1",
+        460
+      ],
+      [
+        100,
+        "World Zone 2",
+        460
+      ],
+      [
+        100,
+        "World Zone 3",
+        460
+      ],
+      [
+        250,
+        "Europe",
+        615
+      ],
+      [
+        250,
+        "World Zone 1",
+        815
+      ],
+      [
+        250,
+        "World Zone 2",
+        955
+      ],
+      [
+        250,
+        "World Zone 3",
+        850
+      ],
+      [
+        500,
+        "Europe",
+        765
+      ],
+      [
+        500,
+        "World Zone 1",
+        1145
+      ],
+      [
+        500,
+        "World Zone 2",
+        1390
+      ],
+      [
+        500,
+        "World Zone 3",
+        1240
+      ],
+      [
+        750,
+        "Europe",
+        1025
+      ],
+      [
+        750,
+        "World Zone 1",
+        1960
+      ],
+      [
+        750,
+        "World Zone 2",
+        1955
+      ],
+      [
+        750,
+        "World Zone 3",
+        1985
+      ]
+    ],
+    "INTL_STANDARD_LARGE_ONLINE": [
+      [
+        100,
+        "Europe",
+        370
+      ],
+      [
+        100,
+        "World Zone 1",
+        450
+      ],
+      [
+        100,
+        "World Zone 2",
+        450
+      ],
+      [
+        100,
+        "World Zone 3",
+        450
+      ],
+      [
+        250,
+        "Europe",
+        535
+      ],
+      [
+        250,
+        "World Zone 1",
+        735
+      ],
+      [
+        250,
+        "World Zone 2",
+        875
+      ],
+      [
+        250,
+        "World Zone 3",
+        765
+      ],
+      [
+        500,
+        "Europe",
+        685
+      ],
+      [
+        500,
+        "World Zone 1",
+        1060
+      ],
+      [
+        500,
+        "World Zone 2",
+        1305
+      ],
+      [
+        500,
+        "World Zone 3",
+        1135
+      ],
+      [
+        750,
+        "Europe",
+        1080
+      ],
+      [
+        750,
+        "World Zone 1",
+        1460
+      ],
+      [
+        750,
+        "World Zone 2",
+        1640
+      ],
+      [
+        750,
+        "World Zone 3",
+        1720
+      ]
+    ],
+    "INTL_TRACKED_SIGNED_LARGE": [
+      [
+        100,
+        "Europe",
+        995
+      ],
+      [
+        100,
+        "World Zone 1",
+        1150
+      ],
+      [
+        100,
+        "World Zone 2",
+        1175
+      ],
+      [
+        100,
+        "World Zone 3",
+        1175
+      ],
+      [
+        250,
+        "Europe",
+        1160
+      ],
+      [
+        250,
+        "World Zone 1",
+        1350
+      ],
+      [
+        250,
+        "World Zone 2",
+        1485
+      ],
+      [
+        250,
+        "World Zone 3",
+        1375
+      ],
+      [
+        500,
+        "Europe",
+        1280
+      ],
+      [
+        500,
+        "World Zone 1",
+        1565
+      ],
+      [
+        500,
+        "World Zone 2",
+        1790
+      ],
+      [
+        500,
+        "World Zone 3",
+        1615
+      ],
+      [
+        750,
+        "Europe",
+        1290
+      ],
+      [
+        750,
+        "World Zone 1",
+        1960
+      ],
+      [
+        750,
+        "World Zone 2",
+        2120
+      ],
+      [
+        750,
+        "World Zone 3",
+        1985
+      ]
+    ],
+    "INTL_TRACKED_SIGNED_LARGE_ONLINE": [
+      [
+        100,
+        "Europe",
+        985
+      ],
+      [
+        100,
+        "World Zone 1",
+        1140
+      ],
+      [
+        100,
+        "World Zone 2",
+        1165
+      ],
+      [
+        100,
+        "World Zone 3",
+        1165
+      ],
+      [
+        250,
+        "Europe",
+        1060
+      ],
+      [
+        250,
+        "World Zone 1",
+        1250
+      ],
+      [
+        250,
+        "World Zone 2",
+        1375
+      ],
+      [
+        250,
+        "World Zone 3",
+        1355
+      ],
+      [
+        500,
+        "Europe",
+        1140
+      ],
+      [
+        500,
+        "World Zone 1",
+        1460
+      ],
+      [
+        500,
+        "World Zone 2",
+        1680
+      ],
+      [
+        500,
+        "World Zone 3",
+        1520
+      ],
+      [
+        750,
+        "Europe",
+        1195
+      ],
+      [
+        750,
+        "World Zone 1",
+        1685
+      ],
+      [
+        750,
+        "World Zone 2",
+        2005
+      ],
+      [
+        750,
+        "World Zone 3",
+        1740
+      ]
+    ],
+    "STAMP_DENOMINATIONS": [
+      [
+        "1st Class",
+        180
+      ],
+      [
+        "2nd Class",
+        91
+      ],
+      [
+        "£2.00",
+        200
+      ],
+      [
+        "£1.50",
+        150
+      ],
+      [
+        "£1.00",
+        100
+      ],
+      [
+        "50p",
+        50
+      ],
+      [
+        "20p",
+        20
+      ],
+      [
+        "10p",
+        10
+      ],
+      [
+        "5p",
+        5
+      ]
+    ],
+    "EVRI_HOME_STANDARD": {
+      "postable": [
+        [
+          1000,
+          270
+        ]
+      ],
+      "small": [
+        [
+          1000,
+          304
+        ],
+        [
+          2000,
+          352
+        ]
+      ],
+      "standard": [
+        [
+          1000,
+          329
+        ],
+        [
+          2000,
+          479
+        ],
+        [
+          5000,
+          659
+        ],
+        [
+          10000,
+          668
+        ],
+        [
+          15000,
+          1028
+        ]
+      ]
+    },
+    "EVRI_HOME_NEXT_DAY": {
+      "postable": [
+        [
+          1000,
+          349
+        ]
+      ],
+      "small": [
+        [
+          1000,
+          390
+        ],
+        [
+          2000,
+          460
+        ]
+      ],
+      "standard": [
+        [
+          1000,
+          412
+        ],
+        [
+          2000,
+          548
+        ],
+        [
+          5000,
+          755
+        ],
+        [
+          10000,
+          772
+        ],
+        [
+          15000,
+          1235
+        ]
+      ]
+    },
+    "EVRI_SHOP_STANDARD": [
+      [
+        1000,
+        262
+      ],
+      [
+        2000,
+        262
+      ],
+      [
+        5000,
+        262
+      ],
+      [
+        10000,
+        587
+      ],
+      [
+        15000,
+        901
+      ]
+    ],
+    "EVRI_SHOP_NEXT_DAY": [
+      [
+        1000,
+        320
+      ],
+      [
+        2000,
+        320
+      ],
+      [
+        5000,
+        320
+      ],
+      [
+        10000,
+        682
+      ],
+      [
+        15000,
+        1061
+      ]
+    ]
+  }
+}

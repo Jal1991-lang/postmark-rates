@@ -1,0 +1,9 @@
+{
+  "manifest_schema_version": 1,
+  "dataset_version": "2026.12.16.1",
+  "published_at": "2026-12-16",
+  "minimum_app_version": "1.0.3.2",
+  "rate_data_schema_version": 1,
+  "rates_file": "rates.json",
+  "sha256": "aa73bf0a6718bc5e289bc37a2b7477d261efb4a61e701c31fb3a8f3650ef89a6"
+}
