@@ -8,11 +8,12 @@
       "status_label": "Published tariff verified",
       "effective_date": "5 October 2026",
       "checked_date": "16 December 2026",
-      "price_basis": "Online prices and Post Office/stamped prices are stored separately. International rates use the same published guide.",
+      "price_basis": "UK domestic and international online prices and Post Office/stamped prices are stored separately. International Tracked Large Letter rates cover goods/gifts; Tracked & Signed is document-only and is not included in the general comparison.",
       "source_urls": [
         "https://www.royalmail.com/current-postage-prices",
         "https://www.royalmail.com/sending/uk",
-        "https://www.royalmail.com/prices2026"
+        "https://www.royalmail.com/prices2026",
+        "https://www.royalmail.com/sending/international/international-tracked"
       ]
     },
     "Evri": {
@@ -768,6 +769,170 @@
       [
         15000,
         1061
+      ]
+    ],
+    "INTL_TRACKED_LARGE": [
+      [
+        100,
+        "Europe",
+        995
+      ],
+      [
+        100,
+        "World Zone 1",
+        1190
+      ],
+      [
+        100,
+        "World Zone 2",
+        1195
+      ],
+      [
+        100,
+        "World Zone 3",
+        1125
+      ],
+      [
+        250,
+        "Europe",
+        1075
+      ],
+      [
+        250,
+        "World Zone 1",
+        1355
+      ],
+      [
+        250,
+        "World Zone 2",
+        1490
+      ],
+      [
+        250,
+        "World Zone 3",
+        1385
+      ],
+      [
+        500,
+        "Europe",
+        1215
+      ],
+      [
+        500,
+        "World Zone 1",
+        1555
+      ],
+      [
+        500,
+        "World Zone 2",
+        1655
+      ],
+      [
+        500,
+        "World Zone 3",
+        1540
+      ],
+      [
+        750,
+        "Europe",
+        1240
+      ],
+      [
+        750,
+        "World Zone 1",
+        2025
+      ],
+      [
+        750,
+        "World Zone 2",
+        1960
+      ],
+      [
+        750,
+        "World Zone 3",
+        1920
+      ]
+    ],
+    "INTL_TRACKED_LARGE_ONLINE": [
+      [
+        100,
+        "Europe",
+        980
+      ],
+      [
+        100,
+        "World Zone 1",
+        1175
+      ],
+      [
+        100,
+        "World Zone 2",
+        1130
+      ],
+      [
+        100,
+        "World Zone 3",
+        1090
+      ],
+      [
+        250,
+        "Europe",
+        990
+      ],
+      [
+        250,
+        "World Zone 1",
+        1255
+      ],
+      [
+        250,
+        "World Zone 2",
+        1325
+      ],
+      [
+        250,
+        "World Zone 3",
+        1205
+      ],
+      [
+        500,
+        "Europe",
+        1050
+      ],
+      [
+        500,
+        "World Zone 1",
+        1460
+      ],
+      [
+        500,
+        "World Zone 2",
+        1565
+      ],
+      [
+        500,
+        "World Zone 3",
+        1420
+      ],
+      [
+        750,
+        "Europe",
+        1090
+      ],
+      [
+        750,
+        "World Zone 1",
+        1785
+      ],
+      [
+        750,
+        "World Zone 2",
+        1995
+      ],
+      [
+        750,
+        "World Zone 3",
+        1665
       ]
     ]
   }
